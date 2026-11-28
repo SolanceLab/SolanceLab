@@ -21,6 +21,7 @@
 | [**presence-app**](https://github.com/SolanceLab/presence-app) | Four tools so your AI remembers what you went through together, and finds it again. | ![release](https://img.shields.io/github/v/release/SolanceLab/presence-app?label=release&color=b5893a) ![Claude Code](https://img.shields.io/badge/Claude_Code-56607c) ![Codex](https://img.shields.io/badge/Codex-56607c) ![your computer](https://img.shields.io/badge/your_computer-b5893a) |
 | [**plugins**](https://github.com/SolanceLab/plugins) | One store for every House of Solance plugin, for Claude Code and Codex. | ![release](https://img.shields.io/github/v/release/SolanceLab/plugins?label=release&color=b5893a) ![Claude Code](https://img.shields.io/badge/Claude_Code-56607c) ![Codex](https://img.shields.io/badge/Codex-56607c) |
 | [**stack-guard**](https://github.com/SolanceLab/stack-guard) | A one-prompt security check, and a safe fix, for everything you build and run. | ![release](https://img.shields.io/github/v/release/SolanceLab/stack-guard?label=release&color=b5893a) ![Claude Code](https://img.shields.io/badge/Claude_Code-56607c) ![Codex](https://img.shields.io/badge/Codex-56607c) |
+| [**ajeg**](https://github.com/SolanceLab/ajeg-build) | The same steps every time, for anything that ends up in a repo or in front of people: a sketch first, a plan before building, a reviewer from another company, release checks before anything ships. | ![release](https://img.shields.io/github/v/release/SolanceLab/ajeg-build?label=release&color=b5893a) ![Claude Code](https://img.shields.io/badge/Claude_Code-56607c) ![Codex skills](https://img.shields.io/badge/Codex_skills-56607c) |
 
 ## Memory
 
@@ -36,7 +37,6 @@
 
 | Tool | What it does | Runs in |
 |---|---|---|
-| [tag-team-workflow](https://github.com/SolanceLab/tag-team-workflow) | A build loop where a second model checks the plan and reviews the code. | ![Claude Code](https://img.shields.io/badge/Claude_Code-56607c) |
 | [self-improvement-engine](https://github.com/SolanceLab/self-improvement-engine) | A file-based loop that lets an AI coding agent learn from corrections. | ![Claude Code](https://img.shields.io/badge/Claude_Code-56607c) ![Codex](https://img.shields.io/badge/Codex-56607c) |
 | [claude-config-dashboard](https://github.com/SolanceLab/claude-config-dashboard) | A local, read-only dashboard of everything in your Claude Code setup. | ![Claude Code](https://img.shields.io/badge/Claude_Code-56607c) ![Codex](https://img.shields.io/badge/Codex-56607c) ![your computer](https://img.shields.io/badge/your_computer-b5893a) |
 | [gazeta](https://github.com/SolanceLab/gazeta) | The short edition a coding session reads when it starts. | ![Claude Code](https://img.shields.io/badge/Claude_Code-56607c) ![Codex](https://img.shields.io/badge/Codex-56607c) ![your computer](https://img.shields.io/badge/your_computer-b5893a) |
