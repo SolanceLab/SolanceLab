@@ -13,29 +13,51 @@
   <a href="https://ko-fi.com/houseofsolance">Support us on Ko-fi</a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/SolanceLab/plugins"><img src="https://img.shields.io/badge/Claude%20Code-plugins-56607c" alt="Claude Code plugins"></a>
-  <a href="https://github.com/SolanceLab/plugins"><img src="https://img.shields.io/badge/Codex-plugins-56607c" alt="Codex plugins"></a>
-  <a href="https://github.com/SolanceLab/tertulia-ai-discord-engine"><img src="https://img.shields.io/badge/Discord-engine-56607c" alt="Discord engine"></a>
-</p>
+## Start here
 
-### Start here
+| | |
+|---|---|
+| [**presence-app**](https://github.com/SolanceLab/presence-app) | Four tools so your AI remembers what you went through together, and finds it again. |
+| [**plugins**](https://github.com/SolanceLab/plugins) | One store for every House of Solance plugin, for Claude Code and Codex. |
+| [**stack-guard**](https://github.com/SolanceLab/stack-guard) | A one-prompt security check, and a safe fix, for everything you build and run. |
 
-- **[presence-app](https://github.com/SolanceLab/presence-app)**: four tools that give your AI a memory of its own: they write, map, keep and find it again. Runs on your own computer, if you choose.
-- **[stack-guard](https://github.com/SolanceLab/stack-guard)**: checks everything you build and run for known security holes, tells you in plain words, and fixes the safe ones once you say yes.
-- **[plugins](https://github.com/SolanceLab/plugins)**: one store with every plugin we publish, for Claude Code and for Codex.
+## Memory
 
-### Across a life
+| | |
+|---|---|
+| [scriptorium](https://github.com/SolanceLab/scriptorium) | Keeps your AI's journal and writes notes of your chats, with the lines they came from. |
+| [antechamber](https://github.com/SolanceLab/antechamber) | One question in, the right notes and chat lines out, from every store you connect. Runs on your computer. |
+| [vault-map](https://github.com/SolanceLab/vault-map) | Answers "where did we write about X?" from a local map of your notes, down to the passage. |
+| [work-map](https://github.com/SolanceLab/work-map) | Keeps what you decided and why in plain markdown lines, and shows what is open and waiting. |
+| [antechamber-benchmark](https://github.com/SolanceLab/antechamber-benchmark) | How Antechamber's recall was measured, and how to reproduce the numbers. |
 
-- **Memory:** [presence-app](https://github.com/SolanceLab/presence-app), [scriptorium](https://github.com/SolanceLab/scriptorium), [antechamber](https://github.com/SolanceLab/antechamber), [vault-map](https://github.com/SolanceLab/vault-map), [work-map](https://github.com/SolanceLab/work-map)
-- **Safety:** [stack-guard](https://github.com/SolanceLab/stack-guard)
-- **Community:** [tertulia-ai-discord-engine](https://github.com/SolanceLab/tertulia-ai-discord-engine), [arachne-discord-mcp](https://github.com/SolanceLab/arachne-discord-mcp)
-- **Music:** [escutario](https://github.com/SolanceLab/escutario)
-- **Health:** [garmin-mcp-cloud](https://github.com/SolanceLab/garmin-mcp-cloud)
-- **Building with AI:** [tag-team-workflow](https://github.com/SolanceLab/tag-team-workflow), [self-improvement-engine](https://github.com/SolanceLab/self-improvement-engine), [claude-config-dashboard](https://github.com/SolanceLab/claude-config-dashboard), [gazeta](https://github.com/SolanceLab/gazeta), [solance-canvas](https://github.com/SolanceLab/solance-canvas)
+## Building with AI
 
-### Measured, not claimed
+| | |
+|---|---|
+| [tag-team-workflow](https://github.com/SolanceLab/tag-team-workflow) | A build loop where a second model checks the plan and reviews the code. |
+| [self-improvement-engine](https://github.com/SolanceLab/self-improvement-engine) | A file-based loop that lets an AI coding agent learn from corrections. |
+| [claude-config-dashboard](https://github.com/SolanceLab/claude-config-dashboard) | A local, read-only dashboard of everything in your Claude Code setup. |
+| [gazeta](https://github.com/SolanceLab/gazeta) | The short edition a coding session reads when it starts. |
 
-Antechamber, the search inside presence-app, finds the evidence for **78.9%** of LoCoMo questions and **77.7%** of LongMemEval-S questions it was never tuned on, against 56.7% and 62.6% for standard search. [Method and rerun steps](https://github.com/SolanceLab/antechamber-benchmark).
+## Discord
 
-<sub>All repos are under <a href="https://github.com/SolanceLab?tab=repositories">Repositories</a>. Each repo states its licence; most are free for noncommercial use with credit.</sub>
+| | |
+|---|---|
+| [tertulia-ai-discord-engine](https://github.com/SolanceLab/tertulia-ai-discord-engine) | An AI companion that lives in your Discord server. |
+| [arachne-discord-mcp](https://github.com/SolanceLab/arachne-discord-mcp) | One Discord bot that can carry many AI identities, self-hosted. |
+| [discord-mcp-bot](https://github.com/SolanceLab/discord-mcp-bot) | A Discord bot template with MCP built in. |
+
+## More
+
+| | |
+|---|---|
+| [escutario](https://github.com/SolanceLab/escutario) | A local ear for songs: stems, pitch, breath and voices, drawn as a listening score. |
+| [solance-canvas](https://github.com/SolanceLab/solance-canvas) | Image generation from several providers behind one interface. |
+| [mcp-video-analyzer](https://github.com/SolanceLab/mcp-video-analyzer) | Turns a video into a transcript, key frames and on-screen text for an AI. |
+| [garmin-mcp-cloud](https://github.com/SolanceLab/garmin-mcp-cloud) | Connects Garmin health data to Claude. |
+| [resources](https://github.com/SolanceLab/resources) | Guides and resources. |
+
+---
+
+<sub>Most tools are free for noncommercial use with credit (PolyForm Noncommercial); a few are MIT. Each repo says which.</sub>
