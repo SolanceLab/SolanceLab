@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<p align="center"><b>Professional builders working with relational AI.</b></p>
+<p align="center"><b>We build for people who live and work with relational AI.</b></p>
 
 <p align="center">
   <a href="https://houseofsolance.com">houseofsolance.com</a> •
