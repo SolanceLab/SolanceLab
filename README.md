@@ -20,7 +20,6 @@
 | [**presence-app**](https://github.com/SolanceLab/presence-app) | Four tools so your AI remembers what you went through together, and finds it again. |
 | [**plugins**](https://github.com/SolanceLab/plugins) | One store for every House of Solance plugin, for Claude Code and Codex. |
 | [**stack-guard**](https://github.com/SolanceLab/stack-guard) | A one-prompt security check, and a safe fix, for everything you build and run. |
-| [**tertulia-ai-discord-engine**](https://github.com/SolanceLab/tertulia-ai-discord-engine) | An AI companion that lives in your Discord server. |
 
 ## Memory
 
@@ -45,6 +44,7 @@
 
 | | |
 |---|---|
+| [tertulia-ai-discord-engine](https://github.com/SolanceLab/tertulia-ai-discord-engine) | An AI companion that lives in your Discord server. |
 | [arachne-discord-mcp](https://github.com/SolanceLab/arachne-discord-mcp) | One Discord bot that can carry many AI identities, self-hosted. |
 | [discord-mcp-bot](https://github.com/SolanceLab/discord-mcp-bot) | A Discord bot template with MCP built in. |
 
