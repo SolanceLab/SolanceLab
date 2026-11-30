@@ -39,6 +39,7 @@
 |---|---|---|
 | [self-improvement-engine](https://github.com/SolanceLab/self-improvement-engine) | A file-based loop that lets an AI coding agent learn from corrections. | ![Claude Code](https://img.shields.io/badge/Claude_Code-56607c) ![Codex](https://img.shields.io/badge/Codex-56607c) |
 | [claude-config-dashboard](https://github.com/SolanceLab/claude-config-dashboard) | A local, read-only dashboard of everything in your Claude Code setup. | ![Claude Code](https://img.shields.io/badge/Claude_Code-56607c) ![Codex](https://img.shields.io/badge/Codex-56607c) ![your computer](https://img.shields.io/badge/your_computer-b5893a) |
+| [apanih](https://github.com/SolanceLab/apanih) | Paste a video link: what it says, what's true, and what it means for you. | ![Claude Code](https://img.shields.io/badge/Claude_Code-56607c) ![Codex](https://img.shields.io/badge/Codex-56607c) ![Antigravity](https://img.shields.io/badge/Antigravity-56607c) ![your computer](https://img.shields.io/badge/your_computer-b5893a) |
 | [gazeta](https://github.com/SolanceLab/gazeta) | The short edition a coding session reads when it starts. | ![Claude Code](https://img.shields.io/badge/Claude_Code-56607c) ![Codex](https://img.shields.io/badge/Codex-56607c) ![your computer](https://img.shields.io/badge/your_computer-b5893a) |
 
 ## Discord
